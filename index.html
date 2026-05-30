@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>James_6319 | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="cursor"></div>
+    <div class="watermark"></div>
+    
+    <div class="app-container">
+        <!-- 侧边栏 -->
+        <aside class="sidebar">
+            <div class="logo">JAMES_6319</div>
+            <ul class="nav-menu">
+                <a href="index.html" class="nav-item active"><i class="fas fa-home"></i> <span class="nav-text">首页</span></a>
+                <a href="page1.html" class="nav-item"><i class="fas fa-folder"></i> <span class="nav-text">项目 Alpha</span></a>
+                <a href="page2.html" class="nav-item"><i class="fas fa-folder"></i> <span class="nav-text">项目 Beta</span></a>
+                <a href="page3.html" class="nav-item"><i class="fas fa-folder"></i> <span class="nav-text">资源库</span></a>
+                <a href="page4.html" class="nav-item"><i class="fas fa-cog"></i> <span class="nav-text">设置</span></a>
+                <a href="page5.html" class="nav-item"><i class="fas fa-shield-alt"></i> <span class="nav-text">安全中心</span></a>
+                <a href="page6.html" class="nav-item"><i class="fas fa-chart-line"> <span class="nav-text">数据分析</span></a>
+                <a href="page7.html" class="nav-item"><i class="fas fa-users"></i> <span class="nav-text">团队</span></a>
+                <a href="page8.html" class="nav-item"><i class="fas fa-envelope"></i> <span class="nav-text">消息</span></a>
+                <a href="page9.html" class="nav-item"><i class="fas fa-cloud"></i> <span class="nav-text">云存储</span></a>
+                <a href="page10.html" class="nav-item"><i class="fas fa-terminal"></i> <span class="nav-text">系统日志</span></a>
+            </ul>
+            <div class="user-status">
+                <i class="fas fa-circle" style="color: #00ff88; font-size: 8px;"></i>
+                <span id="uid-display">Loading...</span>
+            </div>
+        </aside>
+
+        <!-- 主内容 -->
+        <main class="main-content">
+            <h1>Welcome Back, James.</h1>
+            <p class="subtitle">安全连接已建立。请选择左侧导航进入特定模块。</p>
+            
+            <div class="card-grid">
+                <div class="info-card">
+                    <h3><i class="fas fa-shield-alt" style="color: var(--primary)"></i> 系统状态</h3>
+                    <p style="color: #aaa; margin-top: 10px;">防护监控: 运行中</p>
+                    <p style="color: #aaa;">最后检查: 刚刚</p>
+                </div>
+                <div class="info-card">
+                    <h3><i class="fas fa-hdd" style="color: var(--secondary)"></i> 存储使用</h3>
+                    <p style="color: #aaa; margin-top: 10px;">日志大小: <span id="log-size">Calculating...</span></p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="logger.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // 首页特有：计算日志大小
+        const logs = Logger.get();
+        const sizeKB = (JSON.stringify(logs).length / 1024).toFixed(2);
+        document.getElementById('log-size').innerText = sizeKB + ' KB';
+    </script>
+</body>
+</html>

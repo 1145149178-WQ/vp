@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>James_6319 | Project Alpha</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="cursor"></div>
+    <div class="watermark"></div>
+    
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">JAMES_6319</div>
+            <ul class="nav-menu">
+                <a href="index.html" class="nav-item"><i class="fas fa-home"></i> <span class="nav-text">首页</span></a>
+                <!-- 注意：当前页面是 page1，所以这里加 active -->
+                <a href="page1.html" class="nav-item"><i class="fas fa-folder"></i> <span class="nav-text">项目 Alpha</span></a>
+                <a href="page2.html" class="nav-item"><i class="fas fa-folder"></i> <span class="nav-text">项目 Beta</span></a>
+                <a href="page3.html" class="nav-item"><i class="fas fa-folder"></i> <span class="nav-text">资源库</span></a>
+                <a href="page4.html" class="nav-item"><i class="fas fa-cog"></i> <span class="nav-text">设置</span></a>
+                <a href="page5.html" class="nav-item"><i class="fas fa-shield-alt"></i> <span class="nav-text">安全中心</span></a>
+                <a href="page6.html" class="nav-item"><i class="fas fa-chart-line"> <span class="nav-text">数据分析</span></a>
+                <a href="page7.html" class="nav-item"><i class="fas fa-users"></i> <span class="nav-text">团队</span></a>
+                <a href="page8.html" class="nav-item active"><i class="fas fa-envelope"></i> <span class="nav-text">消息</span></a>
+                <a href="page9.html" class="nav-item"><i class="fas fa-cloud"></i> <span class="nav-text">云存储</span></a>
+                <a href="page10.html" class="nav-item"><i class="fas fa-terminal"></i> <span class="nav-text">系统日志</span></a>
+            </ul>
+            <div class="user-status">
+                <i class="fas fa-circle" style="color: #00ff88; font-size: 8px;"></i>
+                <span id="uid-display">Loading...</span>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <h1>项目 Alpha</h1>
+            <p class="subtitle">这是专属于 James_6319 的第一个独立模块空间。</p>
+            
+            <div class="card-grid">
+                <div class="info-card">
+                    <h3>模块状态</h3>
+                    <p style="color: #00ff88; margin-top: 10px;">● 在线</p>
+                </div>
+                <div class="info-card">
+                    <h3>最后更新</h3>
+                    <p style="color: #aaa; margin-top: 10px;">2026-05-28</p>
+                </div>
+                <div class="info-card">
+                    <h3>访问权限</h3>
+                    <p style="color: var(--primary); margin-top: 10px;">Admin Only</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px; background: rgba(0,0,0,0.2); padding: 20px; border-radius: 10px;">
+                <h3>详细内容区域</h3>
+                <p style="color: #ccc; line-height: 1.6; margin-top: 10px;">
+                    在此处放置该页面特有的内容。由于使用了共享的 logger.js 和 script.js，
+                    此页面依然受到防F12保护，并且所有的点击和访问行为都会被记录到本地日志中。
+                    你可以点击侧边栏的其他链接跳转到其他10个页面。
+                </p>
+            </div>
+        </main>
+    </div>
+
+    <script src="logger.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
